@@ -1,1 +1,1 @@
-# <b>Welcome to the freesamples wiki!</b>
+# Welcome to the freesamples wiki!
