@@ -1,1 +1,1 @@
-# **__Welcome to the freesamples wiki!__**
+# <b>Welcome to the freesamples wiki!</b>
