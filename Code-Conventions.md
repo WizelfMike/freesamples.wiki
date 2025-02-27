@@ -1,0 +1,103 @@
+# Variables: 
+* Local variables must be a specific defined data type. They must be specified so no use of var
+> Don't do:
+>```C#
+>private void Funtion()
+>{
+>    var myInt= 1;
+>}
+>```
+
+> Do:
+>```C#
+>private void Funtion()
+>{
+>    int myInt= 1;
+>}
+>```
+
+# Classes
+* Class name = PascalCase
+
+Class name in pascal-case
+```C#
+public class MyClass
+{
+}
+```
+* Property name = Pascalcase
+
+Property name in pascal-case
+```C#
+public int MyInt => 1;
+```
+* Serialisefield = Pascalcase
+
+Serialisefield name in pascal-case
+```C#
+[SerialialiseField]
+private in MyInt;
+```
+* non serialisefield = camelCase
+
+non serialisefield name in camel-case
+```C#
+public int myInt;
+```
+
+* private function names must have an underscore in front of it
+
+private name with underscore
+```C#
+private int _myInt;
+```
+
+# Functions
+* Function names = PascalCase
+
+Function name with pascal-case
+```C#
+private void MyFunction()
+{
+}
+```
+scoped parameters = camelCase
+
+Scoped parameter with camel-case
+```C#
+{
+   int myInt = 1;
+}
+```
+* function parameters = camelCase
+
+function parameter with camel-case
+```C#
+private void MyFunction(int myInt)
+{
+}
+```
+# Class structure:
+1. Serialised fields
+2. Non serialised fields
+3. Properties
+4. Events
+5. functions
+
+* Exaple:
+```C#
+[SerialisedField]
+private int SerialisedFieldInt;
+
+private int nonSerialisedFieldInt;
+
+public int  PropertyInt=> 1;
+
+public UnityEvent onUnityEvent;
+
+private void MyFunction()
+{
+}
+```
+### Git Conventions
+
