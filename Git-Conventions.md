@@ -28,3 +28,7 @@ Directory names are PascalCase, while the branch name is camelCase.
 > Example: Art/artName
 * When working on a bug the directory name is Bug.
 > Example: Bug/bugName
+
+# Pull request conventions:
+* Before making a pull request the feature must have been tested with develop pulled to the feature branch.
+* 
