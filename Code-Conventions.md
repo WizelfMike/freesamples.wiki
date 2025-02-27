@@ -99,5 +99,4 @@ private void MyFunction()
 {
 }
 ```
-### Git Conventions
 
