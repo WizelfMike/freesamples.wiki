@@ -34,6 +34,6 @@ Directory names are PascalCase, while the branch name is camelCase.
 * After a pull request is complete, and it's been confirmed that that branch is no longer needed, the branch is to be removed (Any removed branches can be found under Insight/Network [here](https://github.com/WizelfMike/freesamples/network) on the Github page). 
 * Bugs, if found during testing, are not allowed to be pushed to Develop. These must be fixed before the process may continue. 
 * If the bug is found after the merge, or if it's a fundamental issue, these must be resolved on a separate branch (Bug/bugName).
-* Reviews in the Pull Request must be disclosed with a code snippet highlighted.
+* Reviews in the Pull Request must be disclosed with an explanation, feedback and a code snippet highlighted.
 * Reviews must be concise. If there's any confusion with any feedback given a comment can be left under the review, or they can be approached in the office. 
  
