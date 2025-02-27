@@ -48,4 +48,5 @@ Directory names are PascalCase, while the branch name is camelCase.
 
 # Push conventions:
 * A push commit must be concise, explaining what the push does in a short manner. 
-* A push must be performed at the end of the day, or upon completion of a To Do on the [Trello](https://trello.com/b/c4JMQBFL/team-ate).
+* A push must be performed at the end of the day. 
+* Or upon completion of a To Do on the [Trello](https://trello.com/b/c4JMQBFL/team-ate).
