@@ -23,6 +23,11 @@
 * Bug branches are meant to be made from Develop. Any bugs found in a feature branch must be resolved there. 
 * Bug branches, before being merged, must not only be reviewed, but also tested in the engine. 
 
+### prototype branch:
+* A prototype branch is to be made for testing, and prototyping if the Feature branch is stable. 
+* A prototype branch can only be made from a Feature branch. 
+* When a prototype branch is successful, it can be merged into the respective Feature branch, or removed altogether if the branch was exclusively used for testing.  
+
 # Git naming conventions:
 Directory names are PascalCase, while the branch name is camelCase. 
 
@@ -40,3 +45,7 @@ Directory names are PascalCase, while the branch name is camelCase.
 * If the bug is found after the merge, or if it's a fundamental issue, these must be resolved on a separate branch (Bug/bugName).
 * Reviews in the Pull Request must be disclosed with an explanation, feedback and a code snippet highlighted.
 * Reviews must be concise. If there's any confusion with any feedback given under a pull request, a comment can be left under the review, or they can be approached in real life.
+
+# Push conventions:
+* A push commit must be concise, explaining what the push does in a short manner. 
+* A push must be performed at the end of the day, or upon completion of a To Do on the [Trello](https://trello.com/b/c4JMQBFL/team-ate).
