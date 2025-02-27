@@ -84,7 +84,7 @@ private void MyFunction(int myInt)
 4. Events
 5. functions
 
-* Exaple:
+* Example:
 ```C#
 [SerialisedField]
 private int SerialisedFieldInt;
