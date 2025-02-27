@@ -1,5 +1,5 @@
 # Variables: 
-* Local variables must be a specific defined data type. They must be specified so no use of var
+* Local variables must be a specific defined data type. The use of "var" is strictly prohibited
 > Don't do:
 >```C#
 >private void Funtion()
