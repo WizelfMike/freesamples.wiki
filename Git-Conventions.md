@@ -9,11 +9,18 @@
 
 ### develop:
 * Develop is the default branch for adding everything together before it goes to main.
-* All branches are allowed to merch to develop.
+* All branches are allowed to merge to develop.
 * When merging to develop the feature must have been tested on the feature branch with develop pulled.
 * When merging to develop it must have been reviewed by at least one collaborator.
 * When merging to develop there must be zero mergeconflicts.
 * When merging to develop must be zero open reviews on the pullrequest.
 
 ### feature branch:
-*
+* Feature branches are the branches in which you create features from userstories.
+* 
+
+# Git naming conventions:
+* Feature branch names must have a capital on Feature and the name of the feature is in camelCase.
+> Example:  Feature/featureName
+* Bug branch names must have a capital on Bug and the name of the but is in camelCase.
+> Example: Bug/bugName
