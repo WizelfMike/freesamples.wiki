@@ -20,9 +20,11 @@
 * 
 
 # Git naming conventions:
-* Directory names are PascalCase, while the branch name is camelCase. 
+Directory names are PascalCase, while the branch name is camelCase. 
 
-* Feature branch names must have a capital on Feature and the name of the feature is in camelCase.
+* When working on a feature the directory name is Feature. 
 > Example:  Feature/featureName
-* Bug branch names must have a capital on Bug and the name of the but is in camelCase.
+* When working on art the directory name is Art.
+> Example: Art/artName
+* When working on a bug the directory name is Bug.
 > Example: Bug/bugName
