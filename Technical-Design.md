@@ -51,4 +51,7 @@ This node could be accompanied by a traverser which abides the rules of the inte
 The traverser obviously needs a way to communicate with the intersection-node. This is done by asking the intersection-node the best-corresponding direction with the passed preference direction. The correspondence-value is also returned to the traverser so they can decide if the returned direction is to its liking. By having all this information, the traverser can properly navigate through: corners, T-junctions and intersections:
 ![image3](https://github.com/user-attachments/assets/4c1acba1-58a9-4995-b017-0b841e82a45c)
 
+## Visual Sheet
+![IntersectionNavigation](https://github.com/user-attachments/assets/9e9e9115-eeb5-4c0e-affe-276d04830218)
+
 ***
