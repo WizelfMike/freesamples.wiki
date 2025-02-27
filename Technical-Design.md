@@ -31,3 +31,24 @@ The behavior component is used for configuring the ML-model and the agent passes
 ![rider64_il2yMcohh5](https://github.com/user-attachments/assets/0f72188e-b074-4c51-8fa8-260c068163c4)
 
 ***
+
+# Navigation
+Author: Mitchel Vonk,  
+Created on: 26-02-2025,  
+Last edited on: 26-02-2025,  
+Last edited by: Mitchel Vonk  
+
+## Introduction
+For our game, we want to be able to navigate through the playing-field. This playing field is primarily made up of: corners, T-junctions and intersections. Going from intersection to intersection is done by going on a straight path. So we don’t want to go through walls:  
+![Unity_S3kC2jx77x](https://github.com/user-attachments/assets/8832cf6a-f5b7-4aab-81b0-15e52e8e8671)  
+
+## Possible Solution
+A possible solution could be placing nodes at each intersection that hold the data of allowed directions at the intersection:  
+![image](https://github.com/user-attachments/assets/acfe6a21-5f71-4550-a224-a8f3f1a3c6ca)  
+This node could be accompanied by a traverser which abides the rules of the intersection. That creates a system where the traverser depends on the intersection-node.
+
+## Requirements
+The traverser obviously needs a way to communicate with the intersection-node. This is done by asking the intersection-node the best-corresponding direction with the passed preference direction. The correspondence-value is also returned to the traverser so they can decide if the returned direction is to its liking. By having all this information, the traverser can properly navigate through: corners, T-junctions and intersections:
+![image3](https://github.com/user-attachments/assets/4c1acba1-58a9-4995-b017-0b841e82a45c)
+
+***
