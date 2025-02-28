@@ -13,11 +13,6 @@
 | Lead Scrum Master  | Mikey Clarke  |
 | Note Taker  | Leanne Vergouw  |
 
-* Product Owner: Daan Dijkstra
-* Lead Developer: Mitchel Vonk
-* Lead Artist Simon Doggen
-* Scrum Master: Mikey Clarke
-
 ### Software:
 
 #### Game Engine:
