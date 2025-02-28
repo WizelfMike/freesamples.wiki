@@ -41,16 +41,129 @@ Definitive roles
  - Game Artist
    - Lead artist: Simon.
    - 2D art: Nym.
-   - 3D models: Charlotte, Daan.
+   - 3D models: Charlotte, Daan Piet.
    - 3D texturing: Leanne, Simon.
  - Game Developers
    - Lead developer: Mitchel.
-   - General developers: Mikey, Daan.
+   - General developers: Mikey, Daan Dijkstra.
  - Product(ion)
-   - Product owner: Daan.
+   - Product owner: Daan Dijkstra.
    - Scrum Master: Mikey.
+   - Note taker: Leanne
 
 #### Standown
- - Trello is setup.
- - Github is setup with Unity 6 and branch-rules have been created.
- - 
+ - Trello is set up.
+ - Github is set up with Unity 6 and branch-rules have been created.
+ - Git and code conventions have been created.
+ - Gameplay flow documnt created.
+ - style + mood boards.
+ - Artist planning.
+ - First character concepts.
+ - Begin with the UI concept.
+ - Tried creating a Persona document.
+
+***
+
+### 13-02-205
+#### Standup
+ - Artist
+   - Continuing with the UI concepts.
+   - Beginning with character design.
+   - Maze Layout.
+   - Persona document.
+   - Looking into 3D isometric.
+ - Developers
+   - Brainstorming about basic and core features.
+   - Installing necessary unity packages.
+#### Standown
+ - Artist
+   - Sketch for enemy character 'Diva'.
+   - Worked on UI concepts.
+   - Sketches of 3D Isometric.
+ - Developers
+   - Writing of the user-stories.
+   - Installed the necessary unity packages.
+
+***
+
+### 24-02-2025
+#### Notes
+ - Daan Dijkstra sick.
+ - Standup delayed because of SLB.
+ - Simon not at school from 12:15 until 14:00 because of intake.
+ - Bad Wifi connection.
+
+#### Standup
+ - Artists
+   - Starting with the modeling for 'Diva'.
+   - Finishing up of the 2D concepts.
+   - Finalizing the sketches of the maze/blockout.
+   - Finishing up UI concepts.
+   - Finishing up the Persona Document.
+ - Developers
+   - Researching Unity's ML-agents.
+
+#### Standdown
+ - Artists
+   - Finished sketch of the maze.
+   - Continued with the UI icons and font chosen.
+   - Created 3D model for 'Diva'.
+   - Continued on the character designs/sketches for the player.
+ - Developers
+   - Working prototype for the Unity ML-agents.
+
+***
+
+### 25-02-2025
+#### Notes
+ - Leanne and Charlotte are sick.
+ - Simon and Nym have 'Nederlands' until 10:00.
+
+#### Standup
+ - Artists
+   - Creating the 3D maze blockout.
+   - Finishing up the Character Designs for the player.
+   - Finalizing the UI assets.
+ - Developers
+   - Starting the complete sprint planning now that most paperwork is done/set up.
+   - Writing Technical design documents for features.
+   - Creating a maze navigation system.
+   - Set up of the player input system.
+
+#### Standdown
+ - Artists
+   - Busy with the concepts for the player characters.
+   - Finished 3D models for the maze-blockout.
+   - Made concepts for pick-up/pellets.
+   - Created basic UI icons.
+ - Developers
+   - SCRUM planning for the user-stories.
+   - Created a pick-up/pellet system.
+   - Started with the player input-system.
+   - Working intersection-navigation system.
+
+***
+
+### 26-02-2025
+#### Notes
+ - Mitchel delayed because of Public Transport.
+ - Simon is at school after the first break.
+ - Notes taken per individual from now on.
+
+#### Standup
+Artists:  
+| Name | Description |
+|------|-------------|
+| Daan P | Receiving feedback on the 3D maze blockout, Continuing with the sketches for the pellets |
+| Leanne | Creating the powerpoint for our first sprint review |
+| Charlotte | UV unwrapping for the model of 'Diva', correction of the 'Diva' model size |
+| Nym | Continuation of the player character designs |
+
+Developers:  
+| Name | Description |
+|------|-------------|
+| Mikey | Also working on the powerpoint, ordering Teams files, Explaining the game-mechanics for the artist for the presentation |
+| Daan D | Continuing on the player-input system |
+| Mitchel | Getting Intersection-system to work with the player input, technical design document for the intersection-system, creating a simple level for AI-training |
+
+
