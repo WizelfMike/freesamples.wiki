@@ -166,4 +166,19 @@ Developers:
 | Daan D | Continuing on the player-input system |
 | Mitchel | Getting Intersection-system to work with the player input, technical design document for the intersection-system, creating a simple level for AI-training |
 
+#### Standdown
+Artists:  
+| Name | Description |
+|------|-------------|
+| Charlotte | Done with the UV-unwrapping, started working on a small camera prop |
+| Nym | Worked on the player characters |
+| Daan P | Processing the feedback on the maze-blockouts, creation of new blockouts, Worked on a USB-pellet model |
+| Leanne | Worked on the powerpoint, worked on a UI player-indicator sketch |
+| Simon | Also worked on the UI player-indicator, worked on UI sheets |
 
+Developers:  
+| Name | Description |
+|------|-------------|
+| Mikey | Created a small test-maze, created a design sheets for the pickup/pellet mechanic, small check on the powerpoint, Ordered the Teams files |
+| Daan D | Finished up the player movement, tested the player-movement and found a bug (noted on Trello) |
+| Mitchel | Worked on connecting the player-movement with the intersection-traverser, used the test-maze to train AI |
