@@ -1,5 +1,3 @@
-# General Team Agreements
-
 ## Links: 
 [Trello](https://trello.com/b/c4JMQBFL/team-ate)
 
