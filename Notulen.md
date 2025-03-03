@@ -182,3 +182,56 @@ Developers:
 | Mikey | Created a small test-maze, created a design sheets for the pickup/pellet mechanic, small check on the powerpoint, Ordered the Teams files |
 | Daan D | Finished up the player movement, tested the player-movement and found a bug (noted on Trello) |
 | Mitchel | Worked on connecting the player-movement with the intersection-traverser, used the test-maze to train AI |
+
+***
+
+### 27-02-2025
+#### Notes
+ - Mitchel and Leanne delayed by Public Transport.
+ - Nym Absent until 12:00.
+ - Daan P sick.
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Going to work in the models for the camera props, Processing received feedback, Scaling of the 'Diva' model, Working on the arms of the 'Diva' model |
+| Leanne | Working on documentation, Texturing of the 'USB-Stick' model |
+| Simon | Moddeling of the maze and making it Unity ready |
+| Nym | Working on the character ghost designs |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Working on a technical design document for the pellet/pickup system, updating the Trello board |
+| Daan D | Working on the github-wiki, working on the presentation |
+| Mitchel | Working on the gameloop, updating the github wiki |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Camera prop is finished, Started with the riggin of the 'Diva' model, created sketches for the game over and main menu screens |
+| Leanne | Camera props texturing, USB-Stick pellet textured, worked on the powerpoint |
+| Simon | Worked on Maze blockouts and wall textures |
+| Nym | Worked on the 2D character sprites |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Creation of temporary maze, updated the github wiki, worked on the presentation |
+| Daan D | Worked on the github wiki, worked on the presentation |
+| Mitchel | Finished the game-loop, made a project build, update of the github wiki |
+  
+***
+
+### Retrospective 28-02-2025
+
+***
+
+### Refinement 03-03-2025
+
+***
+
+## Sprint 2
+### 03-03-2025
