@@ -8,7 +8,7 @@
 | Product Owner  | Daan Dijkstra  |
 | Lead Developer  | Mitchel Vonk  |
 | Lead Artist  | Simon Dogger  |
-| Lead Scrum Master  | Mikey Clarke  |
+| Scrum Master  | Mikey Clarke  |
 | Note Taker  | Leanne Vergouw  |
 
 ### Software:
