@@ -14,7 +14,7 @@
 ### Software:
 
 #### Game Engine:
-* Unity
+* Unity version 6000.0.37f1
 
 #### 3D Art:
 * Maya
