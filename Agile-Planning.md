@@ -1,6 +1,6 @@
 # Trello
 We use Trello for our project planning  
-Trell link [here](https://trello.com/b/c4JMQBFL/team-ate)  
+Trello link [here](https://trello.com/b/c4JMQBFL/team-ate)  
 List of agreement:
  - Add your profile to the user-story and todo's you're working on.
  - Your taks' todo's must comply with the DoD before it's moved to done.
