@@ -36,7 +36,9 @@ public int MyInt => 1;
 Serialisefield name in pascal-case
 ```C#
 [SerialialiseField]
-private in MyInt;
+private int MyInt;
+
+public int OtherInt;
 ```
 * non serialisefield = camelCase
 
