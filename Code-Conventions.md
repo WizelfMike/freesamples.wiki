@@ -42,6 +42,7 @@ private in MyInt;
 
 non serialisefield name in camel-case
 ```C#
+[HideInInspector]
 public int myInt;
 ```
 
