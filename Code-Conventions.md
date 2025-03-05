@@ -92,7 +92,8 @@ private void MyFunction(int myInt)
 [SerialisedField]
 private int SerialisedFieldInt;
 
-private int nonSerialisedFieldInt;
+[HideInInspector]
+public int nonSerialisedFieldInt;
 
 public int  PropertyInt=> 1;
 
