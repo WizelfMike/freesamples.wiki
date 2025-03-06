@@ -82,22 +82,25 @@ private void MyFunction(int myInt)
 ```
 # Class structure:
 1. Serialised fields
-2. Non serialised fields
+2. Events
 3. Properties
-4. Events
-5. functions
+4. Non serialised fields
+5. Private variables
+6. functions
 
 * Example:
 ```C#
 [SerialisedField]
 private int SerialisedFieldInt;
 
+public UnityEvent onUnityEvent;
+
+public int PropertyInt=> 1;
+
 [HideInInspector]
 public int nonSerialisedFieldInt;
 
-public int  PropertyInt=> 1;
-
-public UnityEvent onUnityEvent;
+private int _myPrivateInt
 
 private void MyFunction()
 {
