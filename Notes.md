@@ -354,3 +354,79 @@ Developers:
 ***
 
 ### 05-03-2025
+#### Notes
+ - Mikey Dutch exams from 13:45 until 16:00.
+ - Nym exams from 10:30 until 13:00.
+ - Nym going home earlier because of medical reasons.
+ - Mitchel gone from 14:00 'till 14:30 to answer portfolio questions of second year students.
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Dan | Finalising the start,win,lose-screens |
+| Leanne | Texturing of the Circuit and bringing improvements to the USB-stick |
+| Simon | Continuing with the Pellet UI icon, exporting the UI icons |
+| Charlotte | Animating the Diva model |
+| Nym | Creating the walkcycle, and slight tweaking of the ghost colours |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Further linking of the death system to the power pellet system |
+| Daan D | Continuing with the ghost behaviour AI (navigating on their own) |
+| Mitchel | Fixing an intersection bug, Continuing on the ML-agents, ghost switching system |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Dan | Progress on the start-screen |
+| Leanne | Textures of the pellets done |
+| Simon | Pellet UI icons finished, started with the exporting |
+| Charlotte | Model outline to fit the style, started with animations |
+| Nym | Tweaked the ghost colours a bit, started on the walkcycle for them |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Daan D | Worked on the ghost behaviour AI |
+| Mitchel | Worked on the character switch system, resolved the intersectin bug, and worked on ML-agents |
+
+***
+
+### 06-03-2025
+#### Notes
+ - Both Leanne and Nym are sick.
+ - Simon arrives past 11.
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Dan | Continuing on the title-,win-,lose-screens |
+| Charlotte | Continuing with the Diva animations |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Continuing on connecting the death-system with the power-pellet system, will look at Trello for other User-Stories to work on |
+| Daan D | Continuing on the ghost behaviour AI, will Look at pull requests when possible at around 13:00 |
+| Mitchel | Continuing with ML-agents, and asking Simon on the state of the UI-icons so UI can be implemented |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Dan | worked on title-screen and game-over screen |
+| Charlotte | Finished the animations of Diva |
+| Simon | Finished uploading the UI icons, started on the texturing of Diva |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Powerpellet can now respawn, and the players go a little slower when one was picked up by ManPac |
+| Daan D | Continuing on the ghost behaviour AI: can now do distance-checks |
+| Mitchel | Tweaking of the ML-agent training, linking of pellet-active state to ui, added the textures of the Circuit-board and USB-stick |
+
+***
