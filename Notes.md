@@ -154,7 +154,7 @@ Definitive roles
 Artists:  
 | Name | Description |
 |------|-------------|
-| Daan P | Receiving feedback on the 3D maze blockout, Continuing with the sketches for the pellets |
+| Dan | Receiving feedback on the 3D maze blockout, Continuing with the sketches for the pellets |
 | Leanne | Creating the powerpoint for our first sprint review |
 | Charlotte | UV unwrapping for the model of 'Diva', correction of the 'Diva' model size |
 | Nym | Continuation of the player character designs |
@@ -172,7 +172,7 @@ Artists:
 |------|-------------|
 | Charlotte | Done with the UV-unwrapping, started working on a small camera prop |
 | Nym | Worked on the player characters |
-| Daan P | Processing the feedback on the maze-blockouts, creation of new blockouts, Worked on a USB-pellet model |
+| Dan | Processing the feedback on the maze-blockouts, creation of new blockouts, Worked on a USB-pellet model |
 | Leanne | Worked on the powerpoint, worked on a UI player-indicator sketch |
 | Simon | Also worked on the UI player-indicator, worked on UI sheets |
 
@@ -226,12 +226,131 @@ Developers:
 ***
 
 ### Retrospective 28-02-2025
+#### What went well
+ - Working game-loop.
+ - Good looking art concepts.
+ - Pleasant group to work with.
+ - Working well and quick.
+ - Epic game idea's.
+ - Presentation went well, could answer all questions asked.
+ - Made clear rules.
+ - Notifying each other when you're sick/delayed.
+ - Organisation of the work
+ - Communication.
+ - Clear concepts
+ - Quick planning, because of which we could start quite early with development.
+ - Nice devision of roles.
+
+#### What could have gone better
+ - Keeping trello up to date.
+ - Quickly distracted.
+ - Sometimes a bit loud/fidgety.
+ - Allowing too many visitors of other groups.
+ - Better intercommunication between the programmers and artists.
+ - Process of the set up of the presentation.
+ - Better communication about the who's/what's/when's with the presentation.
+ - Try harder to focus on your work: don't make it someone else's problem when you're distracted.
+ - Quicker continuing out of the sketching phase (when possible).
 
 ***
 
 ### Refinement 03-03-2025
 
+| User Story | Priority shift | Reasoning |
+|------------|----------------| ----------|
+| User-Story 10 | Medium -> Low | |
+| User-Story 15 | Low -> Extra | Because of the current workload |
+| User-Story 18 | Low -> Medium | We found it more important than thought before, especially with the camera-settings |
+| User-Story 19 | Low -> Extra | We found it less important, since it's dependant on what we think of the outcome of US18 |
+| User-Story 20 | Low -> Extra | Same reasoning as behind US19 |
+| User-Story 21 | Archived | Same reasoning as behind US19 |
+| User-Story 22 | Low -> Extra | We think that US23 is more important |
+| User-Story 24 | Low -> Extra | Conflicting with available time |
+| User-Story 25 | Low -> Extra | Same as US23 |
+
 ***
 
 ## Sprint 2
 ### 03-03-2025
+#### Notes
+ - Mitchel Delayed.
+ - Daan D and Mikey Dutch lessons at 11:15
+ - Mikey English exams at 13:40
+ - Simon and Nym Dutch lessons at 11:15
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Dan | Talking with Charlotte about ideas |
+| Leanne | Retrospective notes, Logo brainstorming, Texturing, and looking at user-stories |
+| Simon | Working on the Styleguide and Logo brainstorming |
+| Charllotte | Finishing the Diva rigging, Beginning with weight-painting, talking about idea's with Dan |
+| Nym | Working on the colour palette for the characters |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | SCRUM, Better overview for the artists on the trello-board, AVO exam stuff |
+| Daan D | SCRUM, Keeping the trello-board up to date |
+| Mitchel | SCRUM, Updating the Github wiki |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Dan | Finished the Circuit-board model and UV-unwrapped |
+| Leanne | Finished the Retrospective notes, Worked on Logo concepts |
+| Simon | Worked on the Diva health-indicator and the player indicators for the UI |
+| Charlotte | Finished rigging of the Diva model and finished weightpainting of the model |
+| Nym | Worked on colour variations on the player-characters |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Exams, SCRUM, Refinement, and started on a player death system |
+| Daan D | Sprint refinement and planning, started with the Ghost behaviour AI |
+| Mitchel | Sprint refinement and planning, started on the power-pellets |
+
+***
+
+### 04-03-2025
+#### Notes
+ - Charlotte is sick.
+ - Leanne is delayed.
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Dan | Working on the design of the start-screen and the win/lose screen.
+| Leanne | Texturing of the pellets, and working on finalising the Logo concepts |
+| Simon | UI and pellet texturing |
+| Nym | Continuing with the colour designs, starting with the walk-cycle animation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Continuing on the ghost death-system |
+| Daan D | Continuing with the Ghost behaviour AI |
+| Mitchel | Continuing with the power pellets |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Dan | Sketch of the final diva design (coloured), started on the start,win,lose -screen |
+| Leanne | Started with texturing of the circuit and usb (pellet designs) |
+| Simon | Player indicators, player icons, usb-stick Diva indicators and Thumbnail UI |
+| Nym | Finished on the colour designs |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Finished the ghost death-system: "You can now officially die!" |
+| Daan D | Ghost behaviour AI can now receive positions |
+| Mitchel | Power pellet system easy to connect to via unity-events, and worked on more ML-agents |
+
+***
+
+### 05-03-2025
