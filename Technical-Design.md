@@ -55,3 +55,31 @@ The traverser obviously needs a way to communicate with the intersection-node. T
 ![IntersectionNavigation](https://github.com/user-attachments/assets/9e9e9115-eeb5-4c0e-affe-276d04830218)
 
 ***
+
+# Character Switching
+Author: Mitchel Vonk,  
+Created on: 12-03-2025,  
+Last edited on: 12-03-2025,  
+Last edited by: Mitchel Vonk  
+
+## Introduction
+In our game, it is possible for the player to control four different characters in the level. So we need a system that can handle this. One of the possible solutions to this problem is a system that handles switching between the characters.
+
+## Possible Solution
+As a solution, I wrote a system that makes use of Unity's input-actions. When the required key is pressed, a function that cycles to the next character in the list is called:  
+![image](https://github.com/user-attachments/assets/8726d9a9-aa9b-4955-ade4-1a822dbc5162)
+![image](https://github.com/user-attachments/assets/3517ee60-3c07-4681-b83e-4a44d29a747c)
+![image](https://github.com/user-attachments/assets/e398f465-e0e6-4c14-bce7-9479f713edcd)
+
+This prepares the next character by disabling the last controlled character and enabling the specified next character.
+
+## Requirements
+The system that now controls which character the player controls needs to globally communicate which character is being controlled upon switching.
+This so other systems can be notified, for example: UI elements, or the communication of a character getting hit by the enemy.
+
+## Working Solution
+https://github.com/user-attachments/assets/08697398-eff7-4bbc-b567-b59a6c51ba03
+
+## Visual Sheet
+![CharacterSwitcher](https://github.com/user-attachments/assets/9e695605-6a7d-483e-b1d5-2b4a65970ec1)
+
