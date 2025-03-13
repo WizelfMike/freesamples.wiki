@@ -116,19 +116,19 @@ Last edited by: Mikey Clarke
 ## Introduction:
 When Diva picks up a power pellet, they enter a state where they are able to "eliminate" the player. This elimination will stop  the player from moving, and send them to their starting position. 
 
-## Possible Solutions:
+## Possible Solutions
 * Move the player object beneath the map and move them to the centre.
 * Handle the "Death" as a sprite animation.
 * Animate the player body to go under the map and move the player object separately. 
 * Move the player on a linear line towards the centre when they die. 
 
-## Best solution:
+## Best solution
 Animating the player body separate from the player object is the most sound solution. Makes implementing a future death animation easy, and is the fastest solution to set up with a dedicated state for when controls need to be disabled. 
 
-## Visual Sheet: 
+## Visual Sheet
 ![Visual Sheet Death Handling](https://github.com/user-attachments/assets/a23d0d61-72dd-42f5-815a-2eb299b3de29)
 
-Requirements: 
+Requirements
 * Player control body and player sprite mesh body need to be separate. 
 * Timing needs to be right. This will be done with the use of a Enumerator.
 * Animator needs to have a death, dead and idle animation. 
