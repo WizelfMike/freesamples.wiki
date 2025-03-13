@@ -107,6 +107,10 @@ This system has to:
 * Move into a random diraction from time to time.
 * Change behaviour based on whether the enemy can attack the ghost or not.
 
+## VisualSheet
+![visual sheet Ghost behaviour AI](https://github.com/user-attachments/assets/e1f48f20-5477-428e-882d-c66f79d3a49a)
+
+
 # Death Handling
 Author: Mikey Clarke,  
 Created on: 13-03-2025,  
