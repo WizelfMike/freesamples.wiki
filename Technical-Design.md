@@ -108,7 +108,7 @@ This system has to:
 * Change behaviour based on whether the enemy can attack the ghost or not.
 
 ## VisualSheet
-![visual sheet Ghost behaviour AI](https://github.com/user-attachments/assets/e1f48f20-5477-428e-882d-c66f79d3a49a)
+![VisualSheet](https://github.com/user-attachments/assets/19596181-baa0-46e3-a8a2-d1a58f0174b1)
 
 
 # Death Handling
