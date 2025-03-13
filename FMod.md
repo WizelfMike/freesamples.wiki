@@ -54,4 +54,12 @@ Stopping an instance can be tricky. You need to actually define how to stop the 
 >_exampleInstance.stop(FMOD.Studio.STOP_MODE.IMMEDIATE);
 >```
 
-Editing a parameter. 
+#### Editing a parameter
+Editing a parameter is highly encouraged to only do to an FMod instance. Here's the line to edit an Instance's parameter
+>```C#
+>exampleInstance.setParameterByName("ParameterName", parameter_value);
+>```
+Here, the "ParameterName" should be replaced with the Parameter name you want to edit. parameter_value is the given value. So if you need to set it from 0 - 1 to change the music's state, you'd put in:
+>```C#
+>exampleInstance.setParameterByName("Angry", 1);
+>```
