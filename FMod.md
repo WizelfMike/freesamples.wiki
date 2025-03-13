@@ -59,7 +59,7 @@ Editing a parameter is highly encouraged to only do to an FMod instance. Here's 
 >```C#
 >exampleInstance.setParameterByName("ParameterName", parameter_value);
 >```
-Here, the "ParameterName" should be replaced with the Parameter name you want to edit. parameter_value is the given value. So if you need to set it from 0 - 1 to change the music's state, you'd put in:
+Here, the "ParameterName" should be replaced with the Parameter name you want to edit. parameter_value is the given value. So if you need to set a parameter called "Angry" from 0 - 1 to change the music's state, you'd put in:
 >```C#
 >exampleInstance.setParameterByName("Angry", 1);
 >```
