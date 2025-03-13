@@ -126,7 +126,7 @@ When Diva picks up a power pellet, they enter a state where they are able to "el
 Animating the player body separate from the player object is the most sound solution. Makes implementing a future death animation easy, and is the fastest solution to set up with a dedicated state for when controls need to be disabled. 
 
 ## Visual Sheet
-![Visual Sheet Death Handling](https://github.com/user-attachments/assets/a23d0d61-72dd-42f5-815a-2eb299b3de29)
+![Visual Sheet Death Handling](https://github.com/user-attachments/assets/d47f0efc-74e9-4e69-818d-6deebff633aa)
 
 Requirements
 * Player control body and player sprite mesh body need to be separate. 
