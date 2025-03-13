@@ -1,0 +1,57 @@
+# FMod
+
+## What is FMOD?
+Fmod is an audio management software, plugin and framework used for adaptive audio in games. With the use of parameters, FMod can change audio on the fly, or just play audio, acting as a replacement for Unity's built in audio system. For this project, we're using [FMod Studio](https://www.fmod.com/download#) and the [FMod for Unity package](https://www.fmod.com/download#). 
+
+## FMod Studio basics
+
+### FMod Studio
+Fmod Studio is a DAW in which you define parameters and make events. It is separate from Unity, though the project's FMod user can link Unity with FMod for easier testing (This is discouraged as it can cause merge conflicts). 
+Since FMod studio is it's own program in of itself, I recommend you follow the official tutorial video series if you wish to use it. It can be found [here](https://youtube.com/playlist?list=PLp4vT3ssm5SUgEJpDeA0Nb-1BKGxnDu2m&si=5ejjJjDjpDIbOcGL)
+
+### FMod terms
+* **Events**: Are used in the engine to play audio. 
+* **Instance**: An instance of FMod audio. It will play until either the audio is complete, or when it is told to stop in a script. 
+* **Parameter**: A variable used to change FMod audio in some way. Can be changed in code. 
+
+### Fmod Cheat Sheet
+
+#### Playing a Oneshot
+To play a single instance of an FMod event, you need to call a "Oneshot". This does not need further referencing so it can be thrown really anywhere. 
+>```C#
+>private void PlayAudio()
+>{
+>    FMODUnity.RuntimeManager.PlayOneShot("event:/EventLocation");
+>}
+>```
+Inside of the PlayOneShot, the parameter is a string of the directory path for the event. This can easily be gotten by:
+* right clicking the event in Studio and clicking "Copy Path":
+
+![image](https://github.com/user-attachments/assets/659a0716-6758-4228-87d6-b1f4682a64b7)
+
+* Going to the event browser in Unity and clicking on "Get Full Path:
+
+![image](https://github.com/user-attachments/assets/bbc12563-840b-4528-b20c-0f75234525f7)
+
+#### Defining an FMod instance
+Instances are a bit more permanent. It's easier to edit any parameters on them and they're less likely to be lost than a OneShot. First you must define an Instance as a variable. 
+>```C#
+>private FMOD.Studio.EventInstance _exampleInstance;
+>```
+
+Then do this in a function to assign an event to it.
+>```C#
+>_exampleInstance = FMODUnity.RuntimeManager.CreateInstance("event:/ExampleEvent");
+>```
+
+Then do this to play the instance.
+>```C#
+>_exampleInstance.start();
+>
+
+Stopping an instance can be tricky. You need to actually define how to stop the instance. For now, let's have it be immediate. Other methods can be found online. 
+>```C#
+>_exampleInstance.stop(FMOD.Studio.STOP_MODE.IMMEDIATE);
+>```
+
+Editing a parameter. 
