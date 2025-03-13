@@ -11,6 +11,7 @@ Since FMod studio is it's own program in of itself, I recommend you follow the o
 
 ### FMod terms
 * **Events**: Are used in the engine to play audio. 
+* **Oneshot**: A oneshot is an instance of audio that plays an event off once, or till loop, and then destroys itself. Basically a temporary instance. 
 * **Instance**: An instance of FMod audio. It will play until either the audio is complete, or when it is told to stop in a script. 
 * **Parameter**: A variable used to change FMod audio in some way. Can be changed in code. 
 
