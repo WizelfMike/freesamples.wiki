@@ -107,3 +107,14 @@ This system has to:
 * Move into a random diraction from time to time.
 * Change behaviour based on whether the enemy can attack the ghost or not.
 
+# Machine Learning
+Author: Mikey Clarke,  
+Created on: 13-03-2025,  
+Last edited on: 13-03-2025,  
+Last edited by: Mikey Clarke
+
+## Introduction
+When Diva picks up a power pellet, they enter a state where they are able to "eliminate" the player. This elimination will stop  the player from moving, and send them to their starting position. 
+
+## Possible Solutions:
+* Move the player object beneath the map and move them to the centre. 
