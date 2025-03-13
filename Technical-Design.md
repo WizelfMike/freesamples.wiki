@@ -82,4 +82,28 @@ https://github.com/user-attachments/assets/08697398-eff7-4bbc-b567-b59a6c51ba03
 
 ## Visual Sheet
 ![CharacterSwitcher](https://github.com/user-attachments/assets/9e695605-6a7d-483e-b1d5-2b4a65970ec1)
+***
+
+# Ghost behaviour AI
+Author: Daan Dijkstra,  
+Created on: 13-03-2025,  
+Last edited on: 13-03-2025,  
+Last edited by: Daan Dijkstra
+
+## Introduction
+For our game we want the playable characters to be move on their own when not controlled by a player. To achieve this we need a system to do that. One of a possible solution for this is to use the Unity behaviour graph.
+
+## Possible solution
+As a solution I wrote a system that makes use of the Unity behaviour graph. When the ghost is not controlled by a player the behaviour agent (which uses the behaviour graph) activates, and moves the player when it's on an intersection.
+
+(Self is a reference to something on the player often being a monobehaviour class)
+![behaviour graph](https://github.com/user-attachments/assets/e4bfce9f-2f44-4ee5-bac4-e3f3d8ff6ec5)
+
+## Requirements
+This system has to:
+* Move the ghost when not controlled by the player.
+* Turn off when being controlled by the player.
+* Base the momement diraction off where the enemy is.
+* Move into a random diraction from time to time.
+* Change behaviour based on whether the enemy can attack the ghost or not.
 
