@@ -430,3 +430,140 @@ Developers:
 | Mitchel | Tweaking of the ML-agent training, linking of pellet-active state to ui, added the textures of the Circuit-board and USB-stick |
 
 ***
+
+### 10-03-2025
+#### Notes
+ - Simon retakes an exam until 11:00.
+ - Mikey English exam from 11:15 until 14:00.
+ - Daan D Dutch lessons from 11:15 until 12:15.
+ - Dan has to go home earlier because of municipality paperwork.
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Exporting animations from Maya to Unity |
+| Nym | Working on the player sprite animations |
+| Dan | Working on the win-screen and UI buttons |
+| Leanne | Starting with the powerpoint |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Setting up FMod |
+| Daan D | Working on the Behaviour AI |
+| Mitchel | Updating the notes on GitHub, Working on UI, Maybe starting with training the aggressive AI |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Exported the Diva animations, Worked on TV-asset models |
+| Nym | Worked on the walkcycle animations |
+| Leanne | Tested with circuit-board model outlines |
+| Simon | Worked on the texturing of the TV-asset, Diva textures and maze walls |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Successfully imported FMod plugin |
+| Daan D | Worked on the Behaviour AI of the ghosts |
+| Mitchel | Updated the GitHub notes, worked on reactive game UI |
+
+***
+
+### 11-03-2025
+#### Notes
+ - Simon is sick.
+ - Leanne is sick.
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | UV unrwapping for the TV-asset |
+| Nym | Finishing up the animations of for the player ghosts |
+| Dan | Finishing up the win screen and separating the buttons |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Working on the general game audio |
+| Daan D | Continuing with the Behaviour AI for the ghosts |
+| Mitchel | Continuing on with the reactive UI, importing the Diva model, training the aggressive ManPac AI, importing the maze blockouts |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Dan | Win screen is finished, as well as the buttons |
+| Nym | Almost finished with the walk cycle |
+| Charlotte | UV of the tv-asset has been unwrapped, sat with Leanne about the textures for it |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Worked on the general game audio |
+| Daan D | Ghosts can now walk into the direction of ManPac |
+| Mitchel | Reactive UI is finished, there's an agressive ManPac ML-model, maze blockouts have been imported as well as the Diva animations and the win/lose screen + buttons |
+
+***
+
+### 12-03-2025
+#### Notes
+ - Dan and Simon are sick.
+ - Mitchel and Leanne delayed because of NS.
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Nym | Colouring in the walk-cycle animations |
+| Charlotte | Adding some possible extra's for the game and creating a skybox |
+| Leanne | Working on the Powerpoint, and maybe on some extra diva-textures? |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Adding game-music, creating some Visual-Sheets of the worked on features and lookin on Trello if there's anything to pick up |
+| Daan D | Finishing up the Behaviour AI, binding it with Character switching and working on some documentation |
+| Mitchel | Processing Merge requests, possible helping with the Behaviour AI, and working on documentation |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Nym | Worked on colouring in the walk-cycle |
+| Charlotte | Worked on the skybox | 
+| Leanne | Worked on the powerpoint and some diva-textures |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Put music in the game |
+| Daan D | Ghost behaviour works, is connected to the character-switching system and merged |
+| Mitchel | Worked on the skybox, documentation, and merge requests |
+
+***
+
+### 13-02-2025
+#### Notes
+ - School open day, Artists at home; Developers at school.
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Leanne | Working on the Powerpoint, and the Styleguide |
+| Charlotte | Workin on the Powerpoint |
+| Simon | Working on the Powerpoint |
+| Nym | Working on the Powerpoint |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Implementing more sound-effects, and working on documentation |
+| Daan D | Working on the Powerpoint and working on documentation for the ghost behaviour AI |
+| Mitchel | Updating Github and implementing the player-character sprites + animations |
+
+#### Standdown
