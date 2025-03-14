@@ -8,6 +8,8 @@ Fmod is an audio management software, plugin and framework used for adaptive aud
 ### FMod Studio
 Fmod Studio is a DAW in which you define parameters and make events. It is separate from Unity, though the project's FMod user can link Unity with FMod for easier testing (This is discouraged as it can cause merge conflicts). 
 Since FMod studio is it's own program in of itself, I recommend you follow the official tutorial video series if you wish to use it. It can be found [here](https://youtube.com/playlist?list=PLp4vT3ssm5SUgEJpDeA0Nb-1BKGxnDu2m&si=5ejjJjDjpDIbOcGL)
+> [!WARNING]  
+> In Unity, the FMod package has an option to change it's build path. By default, it will choose "FMod Studio". This will cause issues with revision control, so change it to "Multiple Builds", and change the directory to the FMod builds in your Unity asset directory.
 
 ### FMod terms
 * **Events**: Are used in the engine to play audio. 
