@@ -579,3 +579,25 @@ Developers:
 | Mikey | Audio is complete, and updated the wiki with most of my stuff |
 | Daan D | I worked on the documentation for the ghost behaviour AI |
 | Mitchel | Implemented the sprites Nym worked on for the ghost characters and updated the github notes |
+
+***
+
+### Retrospective 14-03-2025
+#### What went well
+ - Overall process went well, everything was done on time.
+ - Working game, presentation went well.
+ - Happy with the result, communication went better this time.
+ - Communication, progression, atmosphere.
+ - Finished product.
+ - Code quality, testing of code for bugs, and communication between devs and artists.
+ - Good art quality in reasonable time.
+
+#### What could have gone better
+ - Doing a user-test.
+ - Keeping Trello better up to date.
+ - More showing of work during the stand-down.
+ - Some assets were a bit last minute, so a better planning is neccesary.
+ - A bit more difficulty in the game.
+ - Communication between developers and artists could go better.
+
+***
