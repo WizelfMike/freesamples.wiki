@@ -567,3 +567,15 @@ Developers:
 | Mitchel | Updating Github and implementing the player-character sprites + animations |
 
 #### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Added some tidbits to the powerpoint and made a turn-in ready file for tomorrow |
+| Simon | Worked on a logo for the project |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Audio is complete, and updated the wiki with most of my stuff |
+| Daan D | I worked on the documentation for the ghost behaviour AI |
+| Mitchel | Implemented the sprites Nym worked on for the ghost characters and updated the github notes |
